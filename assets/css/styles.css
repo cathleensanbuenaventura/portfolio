@@ -852,6 +852,7 @@ display: grid;
 }
 
 .work__card {
+  position: relative;
   background-color: var(--container-color);
   border-radius: 1rem;
   overflow: hidden;
